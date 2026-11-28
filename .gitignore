@@ -1,0 +1,25 @@
+# Compiled Java files
+*.class
+out/
+bin/
+target/
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+
+# External libraries
+lib/*.jar
+
+# Sensitive configuration
+.env
+.env.*
+config.properties
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
